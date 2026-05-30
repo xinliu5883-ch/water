@@ -1,0 +1,155 @@
+page {
+  min-height: 100vh;
+  background: #f5fbfe;
+  color: #17262e;
+}
+
+.page {
+  height: calc(100vh - 44px);
+  box-sizing: border-box;
+  padding: 28rpx 28rpx 48rpx;
+}
+
+.hero {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  padding: 30rpx 30rpx;
+  border-radius: 18rpx;
+  background: linear-gradient(135deg, #eaf8ff 0%, #d5f0f8 100%);
+}
+
+.hero__date {
+  color: #5f7280;
+  font-size: 26rpx;
+}
+
+.hero__title {
+  margin-top: 12rpx;
+  color: #162a33;
+  font-size: 58rpx;
+  font-weight: 800;
+}
+
+.hero__volume {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  color: #287ca9;
+  font-size: 26rpx;
+  font-weight: 600;
+}
+
+.progress {
+  margin-top: 24rpx;
+  padding: 28rpx;
+  border-radius: 16rpx;
+  background: #fff;
+}
+
+.progress__row {
+  display: flex;
+  justify-content: space-between;
+  color: #41525d;
+  font-size: 26rpx;
+}
+
+.progress__row--volume {
+  margin-top: 24rpx;
+}
+
+.progress__track {
+  height: 16rpx;
+  margin-top: 14rpx;
+  overflow: hidden;
+  border-radius: 999rpx;
+  background: #e8eff3;
+}
+
+.progress__bar {
+  height: 100%;
+  border-radius: 999rpx;
+  background: #2f9ed5;
+}
+
+.progress__bar--volume {
+  background: #55bba9;
+}
+
+.section-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 34rpx 4rpx 18rpx;
+  color: #17262e;
+  font-size: 32rpx;
+  font-weight: 700;
+}
+
+.section-head--records {
+  margin-top: 42rpx;
+}
+
+.text-button {
+  height: 56rpx;
+  margin: 0;
+  padding: 0 24rpx;
+  border-radius: 10rpx;
+  color: #2f9ed5;
+  background: #e6f5fb;
+  font-size: 26rpx;
+  line-height: 56rpx;
+}
+
+.cup-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18rpx;
+}
+
+.record-list {
+  overflow: hidden;
+  border-radius: 16rpx;
+  background: #fff;
+}
+
+.record-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 26rpx 28rpx;
+  border-bottom: 2rpx solid #edf2f5;
+}
+
+.record-item:last-child {
+  border-bottom: 0;
+}
+
+.record-item__title {
+  display: block;
+  color: #17262e;
+  font-size: 30rpx;
+  font-weight: 600;
+}
+
+.record-item__time {
+  display: block;
+  margin-top: 6rpx;
+  color: #7a8b95;
+  font-size: 24rpx;
+}
+
+.record-item__volume {
+  color: #2f9ed5;
+  font-size: 30rpx;
+  font-weight: 700;
+}
+
+.empty-state {
+  padding: 44rpx 28rpx;
+  border-radius: 16rpx;
+  color: #7a8b95;
+  background: #fff;
+  font-size: 28rpx;
+  text-align: center;
+}

@@ -1,0 +1,143 @@
+page {
+  min-height: 100vh;
+  background: #f7fafc;
+  color: #17262e;
+}
+
+.page {
+  height: calc(100vh - 44px);
+  padding: 28rpx 28rpx 48rpx;
+  box-sizing: border-box;
+}
+
+.profile-card {
+  display: flex;
+  align-items: center;
+  gap: 26rpx;
+  padding: 32rpx;
+  border-radius: 18rpx;
+  background: #fff;
+}
+
+.avatar-button {
+  width: 132rpx;
+  height: 132rpx;
+  margin: 0;
+  padding: 0;
+  border-radius: 24rpx;
+  overflow: hidden;
+  background: transparent;
+}
+
+.avatar {
+  width: 132rpx;
+  height: 132rpx;
+  border-radius: 24rpx;
+}
+
+.avatar--empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #7a8b95;
+  background: #eaf3f8;
+  font-size: 26rpx;
+}
+
+.profile-info {
+  flex: 1;
+}
+
+.nickname-input {
+  width: 100%;
+  min-height: 58rpx;
+  color: #17262e;
+  font-size: 36rpx;
+  font-weight: 800;
+}
+
+.profile-status {
+  display: block;
+  margin-top: 10rpx;
+  color: #7a8b95;
+  font-size: 24rpx;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18rpx;
+  margin-top: 22rpx;
+}
+
+.stats-item {
+  padding: 28rpx 12rpx;
+  border-radius: 16rpx;
+  background: #eaf8ff;
+  text-align: center;
+}
+
+.stats-item__value {
+  display: block;
+  color: #176f9b;
+  font-size: 38rpx;
+  font-weight: 800;
+}
+
+.stats-item__label {
+  display: block;
+  margin-top: 8rpx;
+  color: #5f7280;
+  font-size: 24rpx;
+}
+
+.account-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 22rpx;
+  padding: 30rpx 28rpx;
+  border-radius: 16rpx;
+  background: #fff;
+}
+
+.account-card__title {
+  display: block;
+  color: #17262e;
+  font-size: 30rpx;
+  font-weight: 700;
+}
+
+.account-card__status {
+  display: block;
+  margin-top: 8rpx;
+  color: #7a8b95;
+  font-size: 24rpx;
+}
+
+.account-card__meta {
+  display: block;
+  margin-top: 6rpx;
+  color: #9aa8af;
+  font-size: 22rpx;
+}
+
+.account-card__tag {
+  padding: 8rpx 16rpx;
+  border-radius: 999rpx;
+  color: #6f806d;
+  background: #eef5ea;
+  font-size: 24rpx;
+}
+
+.sync-button {
+  width: 126rpx;
+  height: 64rpx;
+  margin: 0;
+  padding: 0;
+  border-radius: 10rpx;
+  color: #fff;
+  background: #2f9ed5;
+  font-size: 26rpx;
+  line-height: 64rpx;
+}

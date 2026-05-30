@@ -1,0 +1,19 @@
+<view
+  class="water-cup {{completed ? 'water-cup--done' : ''}}"
+  bindtap="onTap"
+  hover-class="water-cup--hover"
+  aria-role="button"
+  aria-label="第{{index + 1}}杯"
+>
+  <view class="water-cup__glass">
+    <view class="water-cup__fill"></view>
+  </view>
+  <view class="water-cup__label">第{{index + 1}}杯</view>
+  <view wx:if="{{completed}}" class="water-cup__meta">
+    <text>{{time}}</text>
+    <text>{{volume}}ml</text>
+  </view>
+  <view wx:else class="water-cup__meta water-cup__meta--empty">
+    <text>未记录</text>
+  </view>
+</view>

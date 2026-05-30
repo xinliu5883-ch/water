@@ -1,0 +1,60 @@
+<navigation-bar title="历史记录" back="{{false}}" color="#17262e" background="#F7FAFC"></navigation-bar>
+
+<scroll-view class="page" scroll-y type="list">
+  <picker mode="date" value="{{selectedDate}}" bindchange="onDateChange">
+    <view class="date-card">
+      <view>
+        <text class="date-card__label">{{selectedWeekday}}</text>
+        <view class="date-card__title">{{selectedLabel}}</view>
+      </view>
+      <text class="date-card__action">选择日期</text>
+    </view>
+  </picker>
+
+  <view class="summary-grid">
+    <view class="summary-item">
+      <text class="summary-item__value">{{summary.completedCups}}</text>
+      <text class="summary-item__label">次数</text>
+    </view>
+    <view class="summary-item">
+      <text class="summary-item__value">{{summary.totalVolume}}</text>
+      <text class="summary-item__label">ml</text>
+    </view>
+    <view class="summary-item">
+      <text class="summary-item__value">{{summary.volumeProgress}}%</text>
+      <text class="summary-item__label">容量进度</text>
+    </view>
+  </view>
+
+  <view class="section-head">
+    <text>当天记录</text>
+    <button class="text-button" bindtap="onAddRecord">补记</button>
+  </view>
+
+  <view wx:if="{{records.length}}" class="record-list">
+    <view wx:for="{{records}}" wx:key="id" class="record-item" bindtap="onEditRecord" data-id="{{item.id}}">
+      <view>
+        <text class="record-item__title">第{{item.cupIndex + 1}}杯</text>
+        <text class="record-item__time">{{item.time}}</text>
+      </view>
+      <text class="record-item__volume">{{item.volume}}ml</text>
+    </view>
+  </view>
+
+  <view wx:else class="empty-state">
+    <text>这一天还没有记录</text>
+  </view>
+</scroll-view>
+
+<record-editor
+  visible="{{editorVisible}}"
+  title="{{editorTitle}}"
+  record-id="{{editorRecordId}}"
+  date="{{editorDate}}"
+  time="{{editorTime}}"
+  volume="{{editorVolume}}"
+  cup-index="{{editorCupIndex}}"
+  bind:close="onEditorClose"
+  bind:save="onEditorSave"
+  bind:delete="onEditorDelete"
+/>

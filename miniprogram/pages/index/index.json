@@ -1,0 +1,7 @@
+{
+  "usingComponents": {
+    "navigation-bar": "/components/navigation-bar/navigation-bar",
+    "water-cup": "/components/water-cup/water-cup",
+    "record-editor": "/components/record-editor/record-editor"
+  }
+}

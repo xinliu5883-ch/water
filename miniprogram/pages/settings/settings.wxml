@@ -1,0 +1,45 @@
+<navigation-bar title="设置" back="{{false}}" color="#17262e" background="#F7FAFC"></navigation-bar>
+
+<scroll-view class="page" scroll-y type="list">
+  <view class="target-card">
+    <text class="target-card__label">每日目标</text>
+    <view class="target-card__value">{{dailyCupTarget}} 杯</view>
+    <text class="target-card__sub">{{dailyVolumeTarget}}ml</text>
+  </view>
+
+  <view class="setting-group">
+    <view class="setting-row">
+      <view>
+        <text class="setting-row__title">目标杯数</text>
+        <text class="setting-row__hint">1 到 12 杯</text>
+      </view>
+      <view class="stepper">
+        <button class="stepper__button" bindtap="onCupMinus">-</button>
+        <input class="stepper__input" type="number" value="{{dailyCupTarget}}" bindinput="onCupInput" />
+        <button class="stepper__button" bindtap="onCupPlus">+</button>
+      </view>
+    </view>
+
+    <view class="setting-row">
+      <view>
+        <text class="setting-row__title">每杯容量</text>
+        <text class="setting-row__hint">单位 ml</text>
+      </view>
+      <view class="stepper">
+        <button class="stepper__button" bindtap="onVolumeMinus">-</button>
+        <input class="stepper__input stepper__input--wide" type="number" value="{{defaultCupVolume}}" bindinput="onVolumeInput" />
+        <button class="stepper__button" bindtap="onVolumePlus">+</button>
+      </view>
+    </view>
+  </view>
+
+  <view class="sync-card">
+    <view>
+      <text class="sync-card__title">微信登录与云同步</text>
+      <text class="sync-card__status">已接入云环境，数据会自动同步</text>
+    </view>
+    <text class="sync-card__tag">已配置</text>
+  </view>
+
+  <button class="save-button" bindtap="onSave">保存设置</button>
+</scroll-view>

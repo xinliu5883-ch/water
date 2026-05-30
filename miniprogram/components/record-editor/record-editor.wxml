@@ -1,0 +1,33 @@
+<view wx:if="{{visible}}" class="editor-mask" bindtap="onClose">
+  <view class="editor-panel" catchtap="noop">
+    <view class="editor-header">
+      <text class="editor-title">{{title}}</text>
+      <text class="editor-close" bindtap="onClose">关闭</text>
+    </view>
+
+    <view class="editor-field">
+      <text class="editor-label">时间</text>
+      <picker mode="time" value="{{localTime}}" bindchange="onTimeChange">
+        <view class="editor-value">{{localTime || '选择时间'}}</view>
+      </picker>
+    </view>
+
+    <view class="editor-field">
+      <text class="editor-label">容量</text>
+      <view class="editor-input-wrap">
+        <input
+          class="editor-input"
+          type="number"
+          value="{{localVolume}}"
+          bindinput="onVolumeInput"
+        />
+        <text class="editor-unit">ml</text>
+      </view>
+    </view>
+
+    <view class="editor-actions">
+      <button wx:if="{{recordId}}" class="editor-button editor-button--danger" bindtap="onDelete">删除</button>
+      <button class="editor-button editor-button--primary" bindtap="onSave">保存</button>
+    </view>
+  </view>
+</view>

@@ -1,0 +1,54 @@
+<navigation-bar title="个人中心" back="{{false}}" color="#17262e" background="#F7FAFC"></navigation-bar>
+
+<scroll-view class="page" scroll-y type="list">
+  <view class="profile-card">
+    <button class="avatar-button" loading="{{avatarUploading}}" open-type="chooseAvatar" bind:chooseavatar="onChooseAvatar">
+      <image wx:if="{{avatarUrl}}" class="avatar" src="{{avatarUrl}}" mode="aspectFill"></image>
+      <view wx:else class="avatar avatar--empty">
+        <text>头像</text>
+      </view>
+    </button>
+    <view class="profile-info">
+      <input
+        class="nickname-input"
+        type="nickname"
+        value="{{nickName}}"
+        placeholder="填写昵称"
+        bindinput="onNicknameInput"
+      />
+      <text class="profile-status">本地资料</text>
+    </view>
+  </view>
+
+  <view class="stats-grid">
+    <view class="stats-item">
+      <text class="stats-item__value">{{todayCups}}</text>
+      <text class="stats-item__label">今日次数</text>
+    </view>
+    <view class="stats-item">
+      <text class="stats-item__value">{{todayVolume}}</text>
+      <text class="stats-item__label">今日 ml</text>
+    </view>
+    <view class="stats-item">
+      <text class="stats-item__value">{{totalDays}}</text>
+      <text class="stats-item__label">记录天数</text>
+    </view>
+  </view>
+
+  <view class="account-card">
+    <view>
+      <text class="account-card__title">微信登录</text>
+      <text class="account-card__status">云开发会自动识别当前微信用户</text>
+    </view>
+    <text class="account-card__tag">已接入</text>
+  </view>
+
+  <view class="account-card">
+    <view>
+      <text class="account-card__title">云端同步</text>
+      <text class="account-card__status">{{cloudStatus}}</text>
+      <text class="account-card__meta">{{cloudEnvId}}</text>
+    </view>
+    <button class="sync-button" loading="{{syncing}}" bindtap="onSyncCloud">同步</button>
+  </view>
+</scroll-view>

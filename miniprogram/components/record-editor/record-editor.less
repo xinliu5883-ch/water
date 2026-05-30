@@ -1,0 +1,97 @@
+.editor-mask {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 20;
+  display: flex;
+  align-items: flex-end;
+  background: rgba(20, 31, 38, 0.42);
+}
+
+.editor-panel {
+  width: 100%;
+  padding: 34rpx 32rpx calc(40rpx + env(safe-area-inset-bottom));
+  border-radius: 28rpx 28rpx 0 0;
+  background: #fff;
+  box-sizing: border-box;
+}
+
+.editor-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 28rpx;
+}
+
+.editor-title {
+  color: #17262e;
+  font-size: 34rpx;
+  font-weight: 700;
+}
+
+.editor-close {
+  color: #6a7b85;
+  font-size: 26rpx;
+}
+
+.editor-field {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 96rpx;
+  border-bottom: 2rpx solid #edf2f5;
+}
+
+.editor-label {
+  color: #4c5b64;
+  font-size: 28rpx;
+}
+
+.editor-value {
+  color: #17262e;
+  font-size: 30rpx;
+}
+
+.editor-input-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10rpx;
+}
+
+.editor-input {
+  width: 150rpx;
+  color: #17262e;
+  font-size: 30rpx;
+  text-align: right;
+}
+
+.editor-unit {
+  color: #6a7b85;
+  font-size: 26rpx;
+}
+
+.editor-actions {
+  display: flex;
+  gap: 20rpx;
+  margin-top: 34rpx;
+}
+
+.editor-button {
+  flex: 1;
+  height: 88rpx;
+  border-radius: 12rpx;
+  font-size: 30rpx;
+  line-height: 88rpx;
+}
+
+.editor-button--primary {
+  color: #fff;
+  background: #2f9ed5;
+}
+
+.editor-button--danger {
+  color: #d34d3f;
+  background: #fff2ef;
+}

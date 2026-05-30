@@ -1,0 +1,132 @@
+page {
+  min-height: 100vh;
+  background: #f7fafc;
+  color: #17262e;
+}
+
+.page {
+  height: calc(100vh - 44px);
+  padding: 28rpx 28rpx 48rpx;
+  box-sizing: border-box;
+}
+
+.date-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 30rpx;
+  border-radius: 18rpx;
+  background: #fff;
+}
+
+.date-card__label {
+  color: #71818b;
+  font-size: 26rpx;
+}
+
+.date-card__title {
+  margin-top: 8rpx;
+  color: #17262e;
+  font-size: 42rpx;
+  font-weight: 800;
+}
+
+.date-card__action {
+  color: #2f9ed5;
+  font-size: 28rpx;
+}
+
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18rpx;
+  margin-top: 22rpx;
+}
+
+.summary-item {
+  padding: 28rpx 16rpx;
+  border-radius: 16rpx;
+  background: #eaf8ff;
+  text-align: center;
+}
+
+.summary-item__value {
+  display: block;
+  color: #176f9b;
+  font-size: 38rpx;
+  font-weight: 800;
+}
+
+.summary-item__label {
+  display: block;
+  margin-top: 8rpx;
+  color: #5f7280;
+  font-size: 24rpx;
+}
+
+.section-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 34rpx 4rpx 18rpx;
+  font-size: 32rpx;
+  font-weight: 700;
+}
+
+.text-button {
+  height: 56rpx;
+  margin: 0;
+  padding: 0 24rpx;
+  border-radius: 10rpx;
+  color: #2f9ed5;
+  background: #e6f5fb;
+  font-size: 26rpx;
+  line-height: 56rpx;
+}
+
+.record-list {
+  overflow: hidden;
+  border-radius: 16rpx;
+  background: #fff;
+}
+
+.record-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 26rpx 28rpx;
+  border-bottom: 2rpx solid #edf2f5;
+}
+
+.record-item:last-child {
+  border-bottom: 0;
+}
+
+.record-item__title {
+  display: block;
+  color: #17262e;
+  font-size: 30rpx;
+  font-weight: 600;
+}
+
+.record-item__time {
+  display: block;
+  margin-top: 6rpx;
+  color: #7a8b95;
+  font-size: 24rpx;
+}
+
+.record-item__volume {
+  color: #2f9ed5;
+  font-size: 30rpx;
+  font-weight: 700;
+}
+
+.empty-state {
+  padding: 44rpx 28rpx;
+  border-radius: 16rpx;
+  color: #7a8b95;
+  background: #fff;
+  font-size: 28rpx;
+  text-align: center;
+}

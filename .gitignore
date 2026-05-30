@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# WeChat DevTools local files
+project.private.config.json
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Build outputs
+dist/
+miniprogram_npm/

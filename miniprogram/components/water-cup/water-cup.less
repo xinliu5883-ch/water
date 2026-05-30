@@ -1,0 +1,64 @@
+.water-cup {
+  min-height: 220rpx;
+  padding: 24rpx 18rpx;
+  border: 2rpx solid #d8e7ef;
+  border-radius: 16rpx;
+  background: #f7fbfd;
+  box-sizing: border-box;
+  text-align: center;
+  transition: transform 0.12s ease, border-color 0.12s ease, background 0.12s ease;
+}
+
+.water-cup--hover {
+  transform: scale(0.98);
+}
+
+.water-cup--done {
+  border-color: #58a9d4;
+  background: #e9f7fd;
+}
+
+.water-cup__glass {
+  position: relative;
+  width: 74rpx;
+  height: 92rpx;
+  margin: 0 auto 18rpx;
+  border: 6rpx solid #8bb5c8;
+  border-top: 0;
+  border-radius: 0 0 24rpx 24rpx;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.water-cup__fill {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 0;
+  background: linear-gradient(180deg, #74d5ff 0%, #35a7df 100%);
+  transition: height 0.2s ease;
+}
+
+.water-cup--done .water-cup__fill {
+  height: 72%;
+}
+
+.water-cup__label {
+  color: #25323a;
+  font-size: 28rpx;
+  font-weight: 600;
+}
+
+.water-cup__meta {
+  display: flex;
+  justify-content: center;
+  gap: 12rpx;
+  margin-top: 10rpx;
+  color: #2f83ad;
+  font-size: 24rpx;
+}
+
+.water-cup__meta--empty {
+  color: #8a9aa4;
+}

@@ -1,0 +1,79 @@
+<navigation-bar title="喝水记录" back="{{false}}" color="#17262e" background="#F5FBFE"></navigation-bar>
+
+<scroll-view class="page" scroll-y type="list">
+  <view class="hero">
+    <view>
+      <text class="hero__date">{{todayLabel}}</text>
+      <view class="hero__title">{{summary.completedCups}} / {{summary.cupTarget}} 杯</view>
+    </view>
+    <view class="hero__volume">
+      <text>{{summary.totalVolume}}</text>
+      <text>/ {{summary.volumeTarget}}ml</text>
+    </view>
+  </view>
+
+  <view class="progress">
+    <view class="progress__row">
+      <text>杯数进度</text>
+      <text>{{summary.cupProgress}}%</text>
+    </view>
+    <view class="progress__track">
+      <view class="progress__bar" style="width: {{summary.cupProgress}}%;"></view>
+    </view>
+    <view class="progress__row progress__row--volume">
+      <text>容量进度</text>
+      <text>{{summary.volumeProgress}}%</text>
+    </view>
+    <view class="progress__track">
+      <view class="progress__bar progress__bar--volume" style="width: {{summary.volumeProgress}}%;"></view>
+    </view>
+  </view>
+
+  <view class="section-head">
+    <text>今日杯子</text>
+    <button class="text-button" bindtap="onAddRecord">补记</button>
+  </view>
+
+  <view class="cup-grid">
+    <water-cup
+      wx:for="{{cupSlots}}"
+      wx:key="index"
+      index="{{item.index}}"
+      completed="{{item.completed}}"
+      time="{{item.time}}"
+      volume="{{item.volume}}"
+      bind:cuptap="onCupTap"
+    />
+  </view>
+
+  <view class="section-head section-head--records">
+    <text>今日记录</text>
+  </view>
+
+  <view wx:if="{{records.length}}" class="record-list">
+    <view wx:for="{{records}}" wx:key="id" class="record-item" bindtap="onEditRecord" data-id="{{item.id}}">
+      <view>
+        <text class="record-item__title">第{{item.cupIndex + 1}}杯</text>
+        <text class="record-item__time">{{item.time}}</text>
+      </view>
+      <text class="record-item__volume">{{item.volume}}ml</text>
+    </view>
+  </view>
+
+  <view wx:else class="empty-state">
+    <text>今天还没有记录</text>
+  </view>
+</scroll-view>
+
+<record-editor
+  visible="{{editorVisible}}"
+  title="{{editorTitle}}"
+  record-id="{{editorRecordId}}"
+  date="{{editorDate}}"
+  time="{{editorTime}}"
+  volume="{{editorVolume}}"
+  cup-index="{{editorCupIndex}}"
+  bind:close="onEditorClose"
+  bind:save="onEditorSave"
+  bind:delete="onEditorDelete"
+/>
